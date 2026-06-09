@@ -1,0 +1,14 @@
+{
+  "name": "Sanskriti Harrow",
+  "short_name": "Sanskriti",
+  "description": "Hindu festivals, community stories, and charity campaigns in Harrow — Holi, Ganpati, Diwali and more.",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "https://sanskritiharrow.com/",
+  "theme_color": "#fef7ed",
+  "background_color": "#fef7ed"
+}
